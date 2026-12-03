@@ -6,5 +6,10 @@
 # (my-template/scripts/scan-public-lane.sh, run with --media on this file) never looks for this list inside the folder
 # it reads: what is being published does not get to vouch for itself.
 #
-# No folder is listed, and no header is written: nobody has approved one, and a helper never decides one.
-# logo/, photos/ and art/ are empty. What is here and where each file came from: PROVENANCE.md.
+# A helper never decides a folder; a person does. logo/ is listed on Christopher's word of 2026-12-03 ("go ahead and
+# move files into brand-assets for them to see"), for the three candidates for TMade Alex's own mark, drawn by a helper
+# that day. None is chosen; they come down on TMade Alex's word. photos/ and art/ stay unlisted and empty.
+# What is here and where each file came from: PROVENANCE.md.
+
+approved by Christopher W (@drasticstatic) | 2026-12-03
+logo
