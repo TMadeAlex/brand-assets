@@ -5,11 +5,11 @@
 
 # TMadeAlex: brand-assets
 
-*The TRADERMADE wordmark, its colours and its type, described from TMade Alex's own art, and how to use them.*
+*The TRADERMADE wordmark, its colours and its type, described from TMade Alex's own art, and how to use them. And three candidates for TMade Alex's own mark, for him to choose from.*
 
-![Holds](https://img.shields.io/badge/Holds-guidelines_·_colours-34d4d8?style=flat-square)
+![Holds](https://img.shields.io/badge/Holds-guidelines_·_colours_·_3_candidate_marks-34d4d8?style=flat-square)
 ![His art on main](https://img.shields.io/badge/His_art_on_main-none-0c1719?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--11--23-249094?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--03-249094?style=flat-square)
 ![For](https://img.shields.io/badge/For-TMade_Alex-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** TMadeAlex › `brand-assets` · public · `main` is the working branch
@@ -22,8 +22,9 @@
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
 1. <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> **What this is.** A brand shelf for TRADERMADE, TMade Alex's community: [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) describes his wordmark, his colours with their hexes, his type and his dark ground, drafted from the art he already uses.
-2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** TMade Alex, and anyone making something for TRADERMADE with his yes.
-3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Read [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md). For the art itself, go to his own pages: [YouTube @TMadeAlex](https://www.youtube.com/@TMadeAlex) and [TRADERMADE on Whop](https://whop.com/tradermade).
+2. <img src="assets/icons/type.svg" width="16" height="16" alt=""> **His own mark, to choose.** [`logo/`](logo/) holds three candidates that spell TMade Alex in the lettering and colours of [his site](https://tmadealex.github.io/). None is chosen yet: [see them side by side](#-three-candidates-for-his-own-mark).
+3. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** TMade Alex, and anyone making something for TRADERMADE with his yes.
+4. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Read [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md). For the art itself, go to his own pages: [YouTube @TMadeAlex](https://www.youtube.com/@TMadeAlex) and [TRADERMADE on Whop](https://whop.com/tradermade).
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What's here
 
@@ -34,8 +35,8 @@ brand-assets/
 ├── TRADEMARKS.md          ← TRADERMADE, TMade and TMade Alex are his
 ├── LICENSE                ← what the licences cover, and what stays his alone
 ├── PROVENANCE.md          ← every picture here, every piece of his that was looked at, and why his art waits
-├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: none yet
-├── logo/                  ← empty on main
+├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: logo/, on 2026-12-03
+├── logo/                  ← three candidates for his own mark, none chosen yet, and the three side by side
 ├── photos/                ← empty on main
 ├── art/                   ← empty on main
 ├── banner/                ← one banner drawn in his colours, not his logo
@@ -53,12 +54,31 @@ brand-assets/
 
 The rest, and how they are used, are in [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md).
 
+## <img src="assets/icons/type.svg" width="24" height="24" alt=""> Three candidates for his own mark
+
+On 2026-12-03 a helper drew three pictures that spell TMade Alex, so that his home on GitHub can carry his own name
+and leave his community's badge to his community. They are set in the lettering of [his site](https://tmadealex.github.io/)
+(Poppins SemiBold) and in its colours, on the same dark round ground as the TRADERMADE badge, as its sibling.
+**None is chosen yet.** The name is his, and they come down on his word.
+
+<img src="logo/tmade-alex-candidates.png" width="100%" alt="The three candidates side by side at 200, 80 and 40 pixels, on a dark page and on a light page: (a) TMade Alex. on one line, (b) TMade over Alex., (c) TA. Each is white lettering with a cyan dot, on a dark teal circle with a thin ring.">
+
+| | Candidate | Files in [`logo/`](logo/) | How it holds up small |
+|---|---|---|---|
+| (a) | "TMade Alex." on one line | `tmade-alex-one-line.svg`, `-1024.png`, `-800.png` | his name in full; too small to read at 40 px |
+| (b) | "TMade" over "Alex." | `tmade-alex-two-lines.svg`, `-1024.png`, `-800.png` | his name in full, still readable at 80 px; the helper's suggestion |
+| (c) | "TA." | `tmade-alex-ta.svg`, `-1024.png`, `-800.png` | the clearest at 40 px and below, but initials, not his name in full |
+
+How each was made, and from what: [`PROVENANCE.md`](PROVENANCE.md). How to use them until he chooses:
+[`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md).
+
 ## <img src="assets/icons/lock.svg" width="24" height="24" alt=""> Why his art is not here yet
 
 **On `main` there is no copy of his wordmark, his art or his photographs.** This shelf was set up before Alex had said
 what he wants shown, and a copy of someone's logo in a place with their name on it should wait for their yes. A
 branch with his three art files, `with-his-art`, exists only on Christopher's computer and goes up only if Alex says
-yes. [`PROVENANCE.md`](PROVENANCE.md) lists each piece, where he publishes it, and when it was seen.
+yes. [`PROVENANCE.md`](PROVENANCE.md) lists each piece, where he publishes it, and when it was seen. The candidates
+in `logo/` are not his art: they were drawn here, for him to keep, change or take down.
 
 Anything of his that arrives here is his alone. It sits outside this repository's licences, and nobody may reuse it
 without his word ([`LICENSE`](LICENSE)). A helper never decides what is shown in public: a person does, in

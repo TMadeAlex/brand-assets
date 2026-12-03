@@ -3,6 +3,7 @@
 ![Status](https://img.shields.io/badge/Status-draft_for_Alex-34d4d8?style=flat-square)
 ![Drawn from](https://img.shields.io/badge/Drawn_from-his_own_art-0c1719?style=flat-square)
 ![Read](https://img.shields.io/badge/Read-2026--11--23-249094?style=flat-square)
+![His own mark](https://img.shields.io/badge/His_own_mark-3_candidates,_none_chosen-0e2224?style=flat-square)
 ![Not legal advice](https://img.shields.io/badge/Not-legal_advice-64748b?style=flat-square)
 
 > **A gift, and a draft.** A member of TMade Alex's community wrote this page by
@@ -11,7 +12,8 @@
 > stays, and his own word on his brand always beats this page.
 
 The art itself is not on `main`. It stays on his own pages until he says yes
-([`PROVENANCE.md`](PROVENANCE.md) says where each piece was seen and why).
+([`PROVENANCE.md`](PROVENANCE.md) says where each piece was seen and why). What `logo/` holds is different: three
+candidates for TMade Alex's own mark, drawn here (below).
 
 ## <img src="assets/icons/sparkles.svg" width="24" height="24" alt=""> The wordmark
 
@@ -23,6 +25,26 @@ The art itself is not on `main`. It stays on his own pages until he says yes
   picture), and large on the left of his Whop banner.
 - **The name and the wordmark differ in case, on purpose.** The community is written **TRADERMADE** in text (his Whop
   store name); the wordmark is set **tradermade.** in lower case.
+
+## <img src="assets/icons/type.svg" width="24" height="24" alt=""> His own mark: three candidates
+
+TRADERMADE's badge belongs to his community. For his own home on GitHub, a helper drew three pictures that spell
+**TMade Alex** instead, on 2026-12-03, at Christopher's request. **None is chosen yet.** The name is his, and they
+come down on his word. They sit in [`logo/`](logo/), each as an SVG and as 1024 px and 800 px PNGs, with the three side
+by side in `tmade-alex-candidates.png`.
+
+- **(a) one line:** "TMade Alex." His name in full; too small to read at 40 px.
+- **(b) two lines:** "TMade" over "Alex." His name in full and still readable at 80 px. The helper's suggestion.
+- **(c) initials:** "TA." The clearest at 40 px and below, but it is initials, not his name in full.
+- **The lettering** is his site's: Poppins SemiBold (600), letter-spacing −0.025 em, as
+  [his site](https://tmadealex.github.io/)'s header sets "TMade Alex.". The letters are outlines, so no font is needed.
+- **The colours** are his site's: white letters and one dot in primary cyan (`#34d4d8`), sized as the site draws it.
+- **The ground and the ring** are the TRADERMADE badge's, so the two read as siblings: a dark teal glow (`#102e30` to
+  `#0a0e10`) and one thin ring (`#1a5b5e`).
+- **Small sizes.** At 40 px, (a) cannot be read and (b) only just; (c) stays clear. A browser tab icon (16 to 32 px)
+  is smaller still, so it needs (c). From about 80 px up, (b) reads well.
+- **Until he chooses,** they are used only in his own home, on Christopher's word, and never on anything that is not
+  his. Do not stretch, recolour or re-letter them; if one needs to change, it is redrawn from its SVG.
 
 ## <img src="assets/icons/palette.svg" width="24" height="24" alt=""> The colours
 
@@ -52,7 +74,8 @@ Three voices, as his Whop banner uses them:
 | Small lines | a monospace face in letter-spaced capitals, in mid teal or grey | the line under the wordmark, the small label above the headline, the web address |
 
 His pages do not name the typefaces. Until he does, a draft can use any free geometric sans and monospace that look
-close, and say that it is a stand-in.
+close, and say that it is a stand-in. [His site](https://tmadealex.github.io/), made as part of this gift, sets his name
+in Poppins SemiBold, and the candidates for his own mark use the same.
 
 ## <img src="assets/icons/shapes.svg" width="24" height="24" alt=""> The dark ground
 
@@ -75,6 +98,7 @@ close, and say that it is a stand-in.
 - Copy, redraw, stretch, recolour or re-letter the wordmark, or move or recolour its dot.
 - Put his wordmark or his art on anything that is not his, or on anything that suggests he endorses it.
 - Use his art or photographs without his yes. On `main` here, there are none.
+- Treat any of the three candidates as his chosen mark. He has not chosen one.
 - Mix it up with the market-data company called TraderMade. It is unrelated, and nothing here links to it.
 - Make a "TMade Alex" character, mascot or helper persona. There is one TMade Alex.
 
