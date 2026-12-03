@@ -12,6 +12,8 @@
 - **A different company shares the name.** A market-data company is also called TraderMade. It is unrelated to TMade
   Alex and his community, and nothing here links to it or draws from it.
 - **The banners here** were drawn by a script in TRADERMADE's colours. They are not his logo and not marks.
+- **The three candidates in `logo/`** were drawn by a helper on 2026-12-03 for TMade Alex to choose from. They spell
+  his name, which is his. None is chosen, none is claimed as registered, and they come down on his word.
 - Please do not suggest that TMade Alex or TRADERMADE endorses, sponsors or is part of your project.
 - Whop, YouTube, Discord and the other services named belong to their owners, named only to say where things are.
 
