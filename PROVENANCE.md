@@ -20,6 +20,8 @@ picture that is on `main`, and every piece of his that was looked at, with where
 | <img src="assets/icons/type.svg" width="16" height="16" alt=""> | `logo/tmade-alex-one-line.svg`, `-1024.png`, `-800.png` | candidate (a): "TMade Alex." on one line | drawn by a helper, below | 2026-12-03 |
 | <img src="assets/icons/type.svg" width="16" height="16" alt=""> | `logo/tmade-alex-ta.svg`, `-1024.png`, `-800.png` | candidate (c): "TA." | drawn by a helper, below | 2026-12-03 |
 | <img src="assets/icons/type.svg" width="16" height="16" alt=""> | `logo/tmade-alex-candidates.png` | the three side by side at 200, 80 and 40 px, on a dark and a light page | made from the 1024 px files, below | 2026-12-03 |
+| <img src="assets/icons/type.svg" width="16" height="16" alt=""> | `logo/clear/tmade-alex-{one-line,two-lines,ta}-clear-on-dark.svg` and their `-1024`, `-256`, `-64` PNGs | each candidate's letters and dot as drawn, with the dark circle and the thin ring taken away | the candidate SVGs above, with two shapes removed and the frame drawn round the letters; PNGs rendered in Chromium with a clear ground | 2026-12-08 |
+| <img src="assets/icons/type.svg" width="16" height="16" alt=""> | `logo/clear/tmade-alex-{one-line,two-lines,ta}-clear-on-light.svg` and their `-1024`, `-256`, `-64` PNGs | the same, for light grounds: letters in the site's daylight ink `#0c1719`, the dot in its daylight teal `#249094`. A helper's preparation, for him to keep or refuse | the same shapes; the two colours are the ones his site's morning look uses (`src/data/site.ts`: deep and mid) | 2026-12-08 |
 
 The colours in the banners were sampled from his art; the banners themselves contain none of it.
 

@@ -37,6 +37,7 @@ brand-assets/
 ├── PROVENANCE.md          ← every picture here, every piece of his that was looked at, and why his art waits
 ├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: logo/, on 2026-12-03
 ├── logo/                  ← three candidates for his own mark, none chosen yet, and the three side by side
+│   └── clear/             ← the same three with no circle behind them, for dark and for light grounds
 ├── photos/                ← empty on main
 ├── art/                   ← empty on main
 ├── banner/                ← one banner drawn in his colours, not his logo
@@ -68,6 +69,12 @@ and leave his community's badge to his community. They are set in the lettering 
 | (a) | "TMade Alex." on one line | `tmade-alex-one-line.svg`, `-1024.png`, `-800.png` | his name in full; too small to read at 40 px |
 | (b) | "TMade" over "Alex." | `tmade-alex-two-lines.svg`, `-1024.png`, `-800.png` | his name in full, still readable at 80 px; the helper's suggestion |
 | (c) | "TA." | `tmade-alex-ta.svg`, `-1024.png`, `-800.png` | the clearest at 40 px and below, but initials, not his name in full |
+
+**With a clear ground** ([`logo/clear/`](logo/clear/), 2026-12-08): each of the three without its dark circle and ring, so the
+letters sit straight on a page, as at the foot of a printed page. Letters alone cannot read on every ground, so each
+comes twice: `-clear-on-dark` (white letters, the cyan dot, as drawn) and `-clear-on-light` (letters in his site's
+daylight ink `#0c1719`, the dot in its daylight teal `#249094`, as the site's morning look sets them). Each is an SVG
+and PNGs at 1024, 256 and 64 px. The light ones are a helper's preparation, for him to keep or refuse with the rest.
 
 How each was made, and from what: [`PROVENANCE.md`](PROVENANCE.md). How to use them until he chooses:
 [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md).
