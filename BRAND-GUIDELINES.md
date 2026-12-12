@@ -41,6 +41,10 @@ by side in `tmade-alex-candidates.png`.
 - **The colours** are his site's: white letters and one dot in primary cyan (`#34d4d8`), sized as the site draws it.
 - **The ground and the ring** are the TRADERMADE badge's, so the two read as siblings: a dark teal glow (`#102e30` to
   `#0a0e10`) and one thin ring (`#1a5b5e`).
+- **With a clear ground** (`logo/clear/`): the letters and the dot alone, for places where the circle would sit as a
+  tile, such as the foot of a printed page. `-on-dark` keeps the white letters; `-on-light` sets them in the site's
+  daylight ink and teal, as its morning look does. Use the one that matches the ground; never the white ones on white.
+  For a profile picture keep the circle: it is the one form that reads on GitHub's light and dark pages alike.
 - **Small sizes.** At 40 px, (a) cannot be read and (b) only just; (c) stays clear. A browser tab icon (16 to 32 px)
   is smaller still, so it needs (c). From about 80 px up, (b) reads well.
 - **Until he chooses,** they are used only in his own home, on Christopher's word, and never on anything that is not
