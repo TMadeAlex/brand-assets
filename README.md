@@ -79,6 +79,18 @@ and PNGs at 1024, 256 and 64 px. The light ones are a helper's preparation, for 
 How each was made, and from what: [`PROVENANCE.md`](PROVENANCE.md). How to use them until he chooses:
 [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md).
 
+## <img src="assets/icons/type.svg" width="24" height="24" alt=""> The phone icon, and how to swap it
+
+Since 15 December 2026 the site's phone icon (a phone's home screen, and Android through the web app manifest) is
+candidate (b), "TMade" over "Alex.", in white letters on the night ground `#0c1719`, filled to the edges: Christopher's
+lean, live so the site looks finished today. The first way shown, deep teal letters on the morning ground `#d5eaec`,
+is kept beside it in the site's repository. None of the candidates is TMade Alex's choice yet.
+
+**To swap,** change one word in `tmadealex.github.io`: `PHONE_ICON` in `src/data/phone-icon.ts`, `"night"` or
+`"morning"`. The phone icon in every page and the manifest's pictures follow it. Then copy the live form over
+`public/apple-touch-icon.png` (for pages that name no phone icon). The tab is not affected: it already shows "TA."
+light or dark by the device's own setting.
+
 ## <img src="assets/icons/lock.svg" width="24" height="24" alt=""> Why his art is not here yet
 
 **On `main` there is no copy of his wordmark, his art or his photographs.** This shelf was set up before Alex had said
